@@ -293,7 +293,7 @@ const WHATSAPP_NUMERO = '526646784254';
         const s = reads.servicios;
         if (s) {
           sec.servicios.style.setProperty('--p', s.p.toFixed(4));
-          const idx = Math.round(s.p * 3);
+          const idx = Math.round(s.p * Math.max(dots.length - 1, 1));
           dots.forEach((d, i) => d.classList.toggle('on', i === idx));
         }
         // Balanza
